@@ -1,0 +1,14 @@
+{
+  "id": "hello-farcaster-miniapp",
+  "name": "Hello MiniApp",
+  "description": "MiniApp sederhana untuk demo di Farcaster",
+  "iconUrl": "https://yourdomain.vercel.app/public/icon.png",
+  "splashScreenUrl": "https://yourdomain.vercel.app/public/icon.png",
+  "developer": {
+    "name": "Nama Kamu",
+    "url": "https://yourdomain.vercel.app"
+  },
+  "app": {
+    "url": "https://yourdomain.vercel.app/index.html"
+  }
+}
